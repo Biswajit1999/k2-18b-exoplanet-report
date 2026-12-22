@@ -1,0 +1,71 @@
+{
+  "inputBlob": "a11fd6ed56f2b1075b64825f77f40975faf6664d",
+  "n": 27,
+  "checks": [
+    "27 nonoverlap bins",
+    "positive errors",
+    "whitened injected-template recovery"
+  ],
+  "scenarios": [
+    {
+      "rho": 0,
+      "nTemplates": 120,
+      "observed": {
+        "abs": 4.0177261070067205,
+        "z": -4.0177261070067205,
+        "start": 5.375,
+        "end": 5.625,
+        "width": 2
+      },
+      "simulatedNullTrials": 5000,
+      "exceed": 20,
+      "conditionalScanP": 0.004199160167966407,
+      "monteCarloSE": 0.0009144973725331496
+    },
+    {
+      "rho": 0.25,
+      "nTemplates": 120,
+      "observed": {
+        "abs": 3.993581201150753,
+        "z": -3.993581201150753,
+        "start": 5.375,
+        "end": 5.625,
+        "width": 2
+      },
+      "simulatedNullTrials": 5000,
+      "exceed": 23,
+      "conditionalScanP": 0.004799040191961607,
+      "monteCarloSE": 0.0009773443001519521
+    },
+    {
+      "rho": 0.5,
+      "nTemplates": 120,
+      "observed": {
+        "abs": 4.315933686557558,
+        "z": -4.315933686557558,
+        "start": 5.375,
+        "end": 5.625,
+        "width": 2
+      },
+      "simulatedNullTrials": 5000,
+      "exceed": 4,
+      "conditionalScanP": 0.0009998000399920016,
+      "monteCarloSE": 0.00044694528521330965
+    },
+    {
+      "rho": 0.75,
+      "nTemplates": 120,
+      "observed": {
+        "abs": 6.557350047666907,
+        "z": 6.557350047666907,
+        "start": 5.625,
+        "end": 5.875,
+        "width": 2
+      },
+      "simulatedNullTrials": 5000,
+      "exceed": 0,
+      "conditionalScanP": 0.0001999600079984003,
+      "monteCarloSE": 0.0001999600079984003
+    }
+  ]
+}
