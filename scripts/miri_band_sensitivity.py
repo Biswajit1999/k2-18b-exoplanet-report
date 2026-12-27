@@ -19,7 +19,6 @@ from scipy.linalg import cholesky, solve_triangular
 from scipy.optimize import brentq
 from scipy.stats import chi2, ncx2
 
-
 OUT = ROOT / "results" / "miri_band_sensitivity"
 MIRI_SHA256 = "1b0959ba7513ee2c4ff14b8c6060cec05670a547d85f1fd99b8a6fb6eae0e7c2"
 NIR_ENDPOINT = 5.174292
