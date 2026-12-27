@@ -5,12 +5,7 @@ from __future__ import annotations
 import itertools
 import json
 
-import matplotlib
 import numpy as np
-from scipy.linalg import cholesky, solve_triangular
-from scipy.optimize import brentq
-from scipy.stats import chi2, ncx2
-
 from analyze_spectrum import (
     MIRI_PATH,
     ROOT,
@@ -19,9 +14,11 @@ from analyze_spectrum import (
     stable_float,
     write_csv,
 )
+from matplotlib import pyplot as plt
+from scipy.linalg import cholesky, solve_triangular
+from scipy.optimize import brentq
+from scipy.stats import chi2, ncx2
 
-matplotlib.use("Agg")
-from matplotlib import pyplot as plt  # noqa: E402
 
 OUT = ROOT / "results" / "miri_band_sensitivity"
 MIRI_SHA256 = "1b0959ba7513ee2c4ff14b8c6060cec05670a547d85f1fd99b8a6fb6eae0e7c2"
@@ -142,6 +139,7 @@ def verify_power(v_a):
 
 
 def plot(primary, rows):
+    plt.switch_backend("Agg")
     _, w, h, y, sigma, baseline, fitted, _ = primary
     plt.rcParams.update({"svg.hashsalt": "k218b-miri-fixed-bands", "pdf.fonttype": 42,
                          "svg.fonttype": "none", "font.size": 10})

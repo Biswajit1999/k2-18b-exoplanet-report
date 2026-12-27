@@ -3,9 +3,8 @@
 import json
 import unittest
 
-import numpy as np
-
 import miri_band_sensitivity as bands
+import numpy as np
 
 
 class BandSensitivityTests(unittest.TestCase):
