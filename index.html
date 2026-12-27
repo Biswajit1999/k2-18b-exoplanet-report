@@ -213,6 +213,22 @@ footer a:hover { color: var(--accent); }
 
   <p class="muted"><a href="figures/k218b_transmission_spectrum.png">View the quantitative observational-analysis diagnostic</a>.</p>
 
+  <section id="miri-band-sensitivity">
+    <h2>MIRI band amplitudes and conditional sensitivity</h2>
+    <p>The 6.8–7.3 µm and 8.5–9.0 µm bands give +132 ± 56 ppm and −221 ± 73 ppm under the diagonal-error model. The joint p-value rises from 0.000272 to 0.0662 with assumed 0.6 adjacent-bin correlation and a 100 ppm white error floor.</p>
+    <figure>
+      <img src="results/miri_band_sensitivity/miri_band_sensitivity.svg" alt="The published MIRI spectrum and two bands, joint confidence interval projections, and conditional equal-band power for four noise scenarios.">
+      <figcaption>Band amplitudes and sensitivity depend on assumed covariance. All scenarios use a single published reduction. The templates are phenomenological top-hats.</figcaption>
+    </figure>
+    <div id="miri-controls" hidden>
+      <label>Assumed adjacent correlation <select id="miri-rho"><option>0</option><option>0.3</option><option>0.6</option></select></label>
+      <label>Additional white floor (ppm) <select id="miri-floor"><option>0</option><option>50</option><option>100</option></select></label>
+      <p id="miri-result" aria-live="polite"></p>
+    </div>
+    <p><a href="results/miri_band_sensitivity/designs.csv">324 designs (CSV)</a> · <a href="results/miri_band_sensitivity/summary.json">Summary (JSON)</a> · <a href="results/miri_band_sensitivity/miri_band_sensitivity.pdf">Figure (PDF)</a> · <a href="results/miri_band_sensitivity/miri_band_sensitivity.png">Figure (300 DPI PNG)</a> · <a href="https://github.com/Biswajit1999/k2-18b-exoplanet-report/tree/master/results/miri_band_sensitivity">Methods and reproduction</a></p>
+  </section>
+  <script src="scripts/miri-band-explorer.js" defer></script>
+
   <section>
     <h2>The planet, in numbers</h2>
     <p class="muted">Versioned 2026-09-23 snapshot from the NASA Exoplanet Archive TAP <code>pscomppars</code> table; exact query and uncertainties are preserved in <a href="data/system_parameters_snapshot.json">JSON</a>.</p>

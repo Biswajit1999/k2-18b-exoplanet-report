@@ -20,6 +20,17 @@ detector-level re-reduction.
 
 ![Band-definition and MIRI influence audit](results/sensitivity_audit.svg)
 
+## MIRI band amplitudes and conditional sensitivity
+
+A separate [two-band audit](results/miri_band_sensitivity/README.md) fits
+wavelength-integrated contrasts in the 6.8–7.3 and 8.5–9.0 µm regions. The
+primary amplitudes are **+132 ± 56 ppm** and **−221 ± 73 ppm** (conditional
+standard errors). Joint p rises from **0.000272** under the reported diagonal
+errors to **0.0662** under an assumed 0.6 adjacent-bin correlation plus a 100 ppm
+white floor. The equal-band amplitude required for idealised 80% power changes
+from 143 to 234 ppm per band across those two scenarios. The fit uses one
+released MIRI spectrum and two phenomenological bands.
+
 ## Research interpretation and skills demonstrated
 
 The 30 band definitions span 3.119 signed sigma units, and none crosses the declared absolute three-sigma threshold. Removing one influential MIRI bin changes the reported flatness p-value from 0.000968 to 0.07832 (about 80.9-fold). This highlights sensitivity to analysis choices and individual measurements, not a molecular detection or exclusion.

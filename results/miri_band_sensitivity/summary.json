@@ -1,0 +1,50 @@
+{
+  "dataset_doi": "10.5281/zenodo.16277833",
+  "canonical_sha256": "1b0959ba7513ee2c4ff14b8c6060cec05670a547d85f1fd99b8a6fb6eae0e7c2",
+  "source_member": "Spectra/K2-18b_miri_lrs_eureka_taurex.txt",
+  "source_bins": 28,
+  "minimum_bin_lower_edge_um": 5.174292,
+  "nominal_bands_um": [
+    [
+      6.8,
+      7.3
+    ],
+    [
+      8.5,
+      9.0
+    ]
+  ],
+  "literature_windows": "Stevenson et al. (2025) doi:10.3847/1538-3881/ae0338, section 2.1.1",
+  "design_count": 324,
+  "primary": {
+    "drop_5p375": false,
+    "baseline": "linear",
+    "rho_adjacent": 0.0,
+    "white_floor_ppm": 0.0,
+    "blue_shift_um": 0.0,
+    "red_shift_um": 0.0,
+    "bins": 27,
+    "blue_amplitude_ppm": 132.49759257,
+    "red_amplitude_ppm": -220.883521931,
+    "blue_1se_ppm": 55.5549948979,
+    "red_1se_ppm": 72.9710958422,
+    "blue_simultaneous_halfwidth_ppm": 135.98456269,
+    "red_simultaneous_halfwidth_ppm": 178.614768579,
+    "joint_chi2_df2": 16.4190887562,
+    "joint_p": 0.00027204464256,
+    "power80_both_ppm": 143.472942102,
+    "power80_blue_ppm": 171.615782846,
+    "power80_red_ppm": 225.416126148
+  },
+  "minimum_joint_p": 0.000100999035938,
+  "maximum_joint_p": 0.224062579806,
+  "designs_p_below_0p05": 213,
+  "minimum_power80_both_ppm": 124.574170163,
+  "maximum_power80_both_ppm": 281.529872026,
+  "synthetic_validation": {
+    "seed": 20261227,
+    "synthetic_coefficient_draws": 40000,
+    "null_rejection_fraction": 0.0492,
+    "equal_band_80pct_rejection_fraction": 0.800725
+  }
+}
