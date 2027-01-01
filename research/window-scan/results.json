@@ -1,0 +1,230 @@
+{
+  "target": "K2-18 b",
+  "reference": "Jaziri and Drant (2025), https://arxiv.org/abs/2509.13932; Zenodo 16277833",
+  "source": "data/k218b_miri_lrs_eureka_spectrum.txt",
+  "source_git_blob": "a11fd6ed56f2b1075b64825f77f40975faf6664d",
+  "source_sha256": "1b0959ba7513ee2c4ff14b8c6060cec05670a547d85f1fd99b8a6fb6eae0e7c2",
+  "date": "2027-01-02",
+  "n_bins": 27,
+  "n_windows": 120,
+  "window_widths_bins": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "rho_grid": [
+    0,
+    0.3,
+    0.6
+  ],
+  "n_calibration": 20000,
+  "n_independent_null_validation": 10000,
+  "seed": 20270102,
+  "numpy_version": "2.3.5",
+  "boundary": "MIRI 5.125 micron bin excluded to maintain the repository's non-overlap convention. Conditional spectral morphology is not evidence for a molecule or life.",
+  "method": "Two-sided maximum absolute profiled GLS top-hat z across contiguous 2–6 bin windows; constant offset fitted for every template; independent Gaussian null simulations for each assumed AR(1) covariance; no measurement of covariance, no molecular assignment.",
+  "results": [
+    {
+      "leaf": 1,
+      "rho": 0,
+      "global_p": 0.004049797510124494,
+      "local_p_unadjusted": 0.000058762441232434816,
+      "max_abs_z": 4.017726107006688,
+      "signed_z": -4.017726107006688,
+      "peak_window_bins": [
+        0,
+        1
+      ],
+      "peak_window_centres_um": [
+        5.375,
+        5.625
+      ],
+      "amplitude_ppm": -170.06288580400727,
+      "amplitude_se_ppm": 42.32814315227392,
+      "null95_max_z": 3.3204335870313217,
+      "independent_null_fpr": 0.0508,
+      "central_four_bin_injected_power": {
+        "2": 0.2137,
+        "3": 0.524,
+        "4": 0.8365,
+        "5": 0.9733
+      }
+    },
+    {
+      "leaf": 1,
+      "rho": 0.3,
+      "global_p": 0.0050497475126243686,
+      "local_p_unadjusted": 0.000057117578665355334,
+      "max_abs_z": 4.024413104943097,
+      "signed_z": -4.024413104943097,
+      "peak_window_bins": [
+        0,
+        1
+      ],
+      "peak_window_centres_um": [
+        5.375,
+        5.625
+      ],
+      "amplitude_ppm": -186.8025014413978,
+      "amplitude_se_ppm": 46.41732758795375,
+      "null95_max_z": 3.3925310773161335,
+      "independent_null_fpr": 0.0466,
+      "central_four_bin_injected_power": {
+        "2": 0.1917,
+        "3": 0.4798,
+        "4": 0.8083,
+        "5": 0.9653
+      }
+    },
+    {
+      "leaf": 1,
+      "rho": 0.6,
+      "global_p": 0.00024998750062496874,
+      "local_p_unadjusted": 0.0000017567120701110452,
+      "max_abs_z": 4.779569193814259,
+      "signed_z": 4.779569193814259,
+      "peak_window_bins": [
+        1,
+        2
+      ],
+      "peak_window_centres_um": [
+        5.625,
+        5.875
+      ],
+      "amplitude_ppm": 173.21427440967295,
+      "amplitude_se_ppm": 36.24056214812157,
+      "null95_max_z": 3.44521098351352,
+      "independent_null_fpr": 0.0472,
+      "central_four_bin_injected_power": {
+        "2": 0.1683,
+        "3": 0.4347,
+        "4": 0.7669,
+        "5": 0.9542
+      }
+    }
+  ],
+  "posthoc_edge_deletion": [
+    {
+      "removed_centres_um": [
+        5.375
+      ],
+      "rho": 0,
+      "n_windows": 115,
+      "global_p": 0.12714364281785911,
+      "max_abs_z": 2.987282085467365,
+      "peak_window_centres_um": [
+        8.375,
+        8.875
+      ]
+    },
+    {
+      "removed_centres_um": [
+        5.375
+      ],
+      "rho": 0.3,
+      "n_windows": 115,
+      "global_p": 0.27228638568071595,
+      "max_abs_z": 2.761637337349547,
+      "peak_window_centres_um": [
+        10.375,
+        10.875
+      ]
+    },
+    {
+      "removed_centres_um": [
+        5.375
+      ],
+      "rho": 0.6,
+      "n_windows": 115,
+      "global_p": 0.032448377581120944,
+      "max_abs_z": 3.5587119589480425,
+      "peak_window_centres_um": [
+        6.125,
+        6.375
+      ]
+    },
+    {
+      "removed_centres_um": [
+        5.625
+      ],
+      "rho": 0,
+      "n_windows": 110,
+      "global_p": 0.11564421778911055,
+      "max_abs_z": 3.0090971062235514,
+      "peak_window_centres_um": [
+        10.375,
+        10.875
+      ]
+    },
+    {
+      "removed_centres_um": [
+        5.625
+      ],
+      "rho": 0.3,
+      "n_windows": 110,
+      "global_p": 0.14439278036098194,
+      "max_abs_z": 2.99017171650192,
+      "peak_window_centres_um": [
+        5.875,
+        7.125
+      ]
+    },
+    {
+      "removed_centres_um": [
+        5.625
+      ],
+      "rho": 0.6,
+      "n_windows": 110,
+      "global_p": 0.0014499275036248187,
+      "max_abs_z": 4.260591668013558,
+      "peak_window_centres_um": [
+        5.875,
+        7.125
+      ]
+    },
+    {
+      "removed_centres_um": [
+        5.375,
+        5.625
+      ],
+      "rho": 0,
+      "n_windows": 110,
+      "global_p": 0.08429578521073947,
+      "max_abs_z": 3.117193969033287,
+      "peak_window_centres_um": [
+        8.375,
+        8.875
+      ]
+    },
+    {
+      "removed_centres_um": [
+        5.375,
+        5.625
+      ],
+      "rho": 0.3,
+      "n_windows": 110,
+      "global_p": 0.22683865806709663,
+      "max_abs_z": 2.821784171531447,
+      "peak_window_centres_um": [
+        8.375,
+        8.875
+      ]
+    },
+    {
+      "removed_centres_um": [
+        5.375,
+        5.625
+      ],
+      "rho": 0.6,
+      "n_windows": 110,
+      "global_p": 0.01694915254237288,
+      "max_abs_z": 3.7022065995087847,
+      "peak_window_centres_um": [
+        6.125,
+        6.375
+      ]
+    }
+  ]
+}
